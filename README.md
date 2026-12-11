@@ -10,6 +10,15 @@ Sei nicht scheu und durchstöbere mal etwas rum, vielleicht findest du wonach du
 * 🔗 **Links:** High-quality resources, write-ups, and tools discovered along the way.
 * 📝 **Summaries:** Quick recaps of vulnerabilities, exploits, and defense mechanisms.
 
+# Useful Linux Tipps
+## 💻Terminal commands
+* Option + click ➡️ cursor jumps to where you click
+* CTRL + A / CTRL + E ➡️ start/end of the line
+* CTRL + U / CTRL + K ➡️ clear the line /clear everything after the cursor
+* CTRL + Y ➡️ paste back what you just deleted
+* CTRL + R ➡️ search your command history
+* sudo !! ➡️ run last command again with sudo
+* CTRL + L / clear ➡️ clear the screen
 
 # Pentesting Guides
 * 🧾 **[Cheatsheet (Kali-Linux)](Pentesting/Cheatsheet.txt):** Hier findest du mein selbst-angefertigtes Cheatsheet, welches ich für das Pentesting nutze.
